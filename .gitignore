@@ -1,0 +1,4 @@
+validated_data.csv
+.aws/
+__pycache__/
+*.pyc

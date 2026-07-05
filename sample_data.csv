@@ -1,0 +1,6 @@
+sample_id,test_name,result,unit,timestamp
+S001,pH,7.4,pH,2026-07-01 09:00:00
+S002,Temperature,37.2,Celsius,2026-07-01 09:15:00
+S003,Conductivity,,mS/cm,2026-07-01 09:30:00
+S004,pH,thirteen,pH,2026-07-01 09:45:00
+S005,Temperature,36.8,Celsius,2026-07-01 10:00:00
